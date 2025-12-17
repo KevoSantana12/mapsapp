@@ -1,5 +1,4 @@
-import React from 'react'
-import { Text, View } from 'react-native'
+import { StyleSheet, Text, View } from 'react-native'
 
 const MapScreen = () => {
     return (
@@ -8,5 +7,14 @@ const MapScreen = () => {
         </View>
     )
 }
+
+const styles = StyleSheet.create({
+    container: {
+        flex: 1,
+    },
+    map: {
+        width: '100%'
+    }
+})
 
 export default MapScreen
